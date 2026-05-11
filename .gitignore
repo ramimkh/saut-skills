@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+.pytest_cache/
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Local install artifacts
+install_zips/
+*.zip
+*.skill
+
+# Local user context (the framework + user-context pattern means these stay private)
+.claude/context/
+context/*.local.md
+
+# Logs
+*.log
